@@ -1,0 +1,2 @@
+powerful <= 1000000000 : 67231
+pairs marked (i<=j): 1769636408
